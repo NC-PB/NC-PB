@@ -9,7 +9,6 @@
   <a href="https://peterbuilds.dev"><img src="https://img.shields.io/badge/Portfolio-peterbuilds.dev-1e3250?style=flat-square" alt="Portfolio: peterbuilds.dev"></a>
   <a href="https://github.com/CNC-Master-xyz"><img src="https://img.shields.io/badge/Open%20source-CNC--Master-1e3250?style=flat-square" alt="Open source: CNC-Master"></a>
   <img src="https://img.shields.io/badge/Location-Switzerland-1e3250?style=flat-square" alt="Location: Switzerland">
-  <img src="https://img.shields.io/badge/Open%20to%20work-CH%20%26%20Remote-2e7d32?style=flat-square" alt="Open to work: Switzerland and remote">
 </p>
 
 ---
